@@ -1,0 +1,202 @@
+
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Thuê Bạn Gái</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial;
+    background:#fff0f5;
+    text-align:center;
+    color:#6A1B9A;
+}
+
+header{
+    background:linear-gradient(to right,
+    red,orange,yellow,green,blue,violet);
+    padding:20px;
+    color:black;
+}
+
+section{
+    padding:40px;
+}
+
+.container{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    width:320px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.premium{border:3px solid gold;}
+.cheap{border:3px solid #ff69b4;}
+
+button{
+    background:#ff69b4;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:20px;
+    cursor:pointer;
+    margin-top:15px;
+}
+
+button:hover{
+    background:#ff1493;
+}
+
+.gallery{
+    display:none;
+    margin-top:30px;
+}
+
+.row{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    margin:20px 0;
+    flex-wrap:wrap;
+}
+
+.item{
+    background:white;
+    padding:15px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+img{
+    width:250px;
+    height:auto;
+    border-radius:15px;
+}
+</style>
+
+<script>
+function showPremium(){
+    document.getElementById("packages").style.display="none";
+    document.getElementById("premiumGallery").style.display="block";
+}
+
+function showCheap(){
+    document.getElementById("packages").style.display="none";
+    document.getElementById("cheapGallery").style.display="block";
+}
+
+function goBack(){
+    document.getElementById("premiumGallery").style.display="none";
+    document.getElementById("cheapGallery").style.display="none";
+    document.getElementById("packages").style.display="block";
+}
+</script>
+
+</head>
+<body>
+
+<header>
+<h1>💖 Thuê Bạn Gái 💖</h1>
+<p>Kết nối - Vui vẻ - Tôn trọng</p>
+</header>
+
+<section id="packages">
+<h2>Chọn Gói Phù Hợp</h2>
+
+<div class="container">
+
+<div class="card premium">
+<h3>💎 Chất Lượng Cao</h3>
+<p>✔ Đi sự kiện</p>
+<p>✔ Du lịch</p>
+<p>✔ Phong cách sang trọng</p>
+<p>✔ Kèm riêng 1:1 và xăm</p>
+<button onclick="showPremium()">Đặt ngay</button>
+</div>
+
+<div class="card cheap">
+<h3>💸 Hàng rẻ tiền</h3>
+<p>✔ Trò chuyện</p>
+<p>✔ Đi cà phê</p>
+<p>✔ Thời gian ngắn</p>
+<button onclick="showCheap()">Đặt ngay</button>
+</div>
+
+</div>
+</section>
+
+<!-- PREMIUM -->
+<section id="premiumGallery" class="gallery">
+<h2>💎 Gói Chất Lượng Cao 💎</h2>
+
+<div class="row">
+<div class="item">
+<img src="https://i.postimg.cc/qRvJcDKC/z7567684306900-c693fbe376ff4e880664f73ec0355e54.jpg">
+<button onclick="alert('Bạn đã chọn người mới nhất')">Chọn</button>
+</div>
+
+<div class="item">
+<img src="https://i.postimg.cc/BnBmWm8b/z7567601874797-1e5a180c685baa7fac480dfe8e6fb5bc.jpg">
+<button onclick="alert('Bạn đã chọn người 1')">Chọn</button>
+</div>
+</div>
+
+<div class="row">
+<div class="item">
+<img src="https://i.postimg.cc/DzC50md9/z7567606497044-6658c007a4f458c46ff59795b7f9f79a.jpg">
+<button onclick="alert('Bạn đã chọn người 2')">Chọn</button>
+</div>
+
+<div class="item">
+<img src="https://i.postimg.cc/W3krV498/z7567601902179-97c43cf76331a940246bebaf9582bf36.jpg">
+<button onclick="alert('Bạn đã chọn người 3')">Chọn</button>
+</div>
+</div>
+
+<div class="row">
+<div class="item">
+<img src="https://i.postimg.cc/FK2dT49B/z7567596862665-805c2bd3e5ae333b1841b2708c663eef.jpg">
+<button onclick="alert('Bạn đã chọn người 4')">Chọn</button>
+</div>
+</div>
+
+<button onclick="goBack()">Quay lại</button>
+</section>
+
+<!-- CHEAP -->
+<section id="cheapGallery" class="gallery">
+<h2>💸 Gói Hàng Rẻ 💸</h2>
+
+<div class="row">
+<div class="item">
+<img src="https://i.postimg.cc/3RRSF2x1/xxx.jpg">
+<button onclick="alert('Bạn đã chọn người 1 (gói rẻ)')">Chọn</button>
+</div>
+
+<div class="item">
+<img src="https://i.postimg.cc/VLBh1fpX/z7567667371563-fdd77c155ff5c21fa220bd90c4c54c40.jpg">
+<button onclick="alert('Bạn đã chọn người 2 (gói rẻ)')">Chọn</button>
+</div>
+
+<div class="item">
+<img src="https://i.postimg.cc/GpN7zH8K/z7567669341139-1632305af5a5f0585f035d72898e873f.jpg">
+<button onclick="alert('Bạn đã chọn người 3 (gói rẻ)')">Chọn</button>
+</div>
+</div>
+
+<button onclick="goBack()">Quay lại</button>
+</section>
+
+</body>
+</html>
